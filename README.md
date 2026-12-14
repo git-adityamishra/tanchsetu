@@ -9,12 +9,8 @@ TanchSetu is a voice-first, offline-resilient Progressive Web App (PWA) and Fast
 
 ## Live Deployment
 
-- **Frontend PWA (Vercel):** `https://<your-vercel-app>.vercel.app` *(update after Vercel deploy)*
-- **Backend API (Render):** `https://<your-render-service>.onrender.com` *(update after Render deploy)*
-- **Demo Video (YouTube):** `https://youtu.be/<your-video-id>` *(update after upload)*
-- **Health Check:** `GET /health`
-- **Automated Compliance Eval:** `GET /eval` (**8/8 checks — 100.0%**)
-
+- **Frontend PWA (Vercel) & Backend API (Render):** Live production URLs are provided directly in the hackathon submission portal and pitch deck (omitted from this public README to preserve live Sarvam AI / Lyzr API quotas and avoid shared SQLite demo collisions during judging).
+- **Automated Eval Endpoint:** `GET /eval` (8/8 checks — 100%)
 ---
 
 ## Key Capabilities & Architecture
