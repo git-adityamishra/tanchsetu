@@ -1557,7 +1557,9 @@ export const TabJewellerCounter: React.FC<TabJewellerCounterProps> = ({
                     </div>
                     <div className="mt-0.5 truncate font-mono text-base font-extrabold text-rose-700 sm:text-lg">
                       {String(
-                        compareResult.comparison.delta_fine_g ??
+                        compareResult.comparison.diff_g ??
+                          compareResult.comparison.diff_fine_g ??
+                          compareResult.comparison.delta_fine_g ??
                           compareResult.comparison.dispute_delta_fine_g ??
                           compareResult.comparison.fine_gold_delta_g ??
                           '—'
@@ -1572,7 +1574,8 @@ export const TabJewellerCounter: React.FC<TabJewellerCounterProps> = ({
                     <div className="mt-0.5 truncate font-mono text-base font-extrabold text-rose-700 sm:text-lg">
                       ₹
                       {String(
-                        compareResult.comparison.delta_inr ??
+                        compareResult.comparison.diff_inr ??
+                          compareResult.comparison.delta_inr ??
                           compareResult.comparison.dispute_delta_inr ??
                           compareResult.comparison.dispute_value_inr ??
                           '—'
